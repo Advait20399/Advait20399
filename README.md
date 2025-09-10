@@ -39,8 +39,13 @@
 - **R&D Engineer** - Innovating in renewable technologies
 
 ## 📚 Education
+
 🎓 **Master's in Smart Energy Systems** | Germany  
 *Specialization: Renewable Energy Technology, Energy Systems Simulation, Hydrogen Technology, Climate Policy Analysis*
+
+🔧 **Bachelor's in Mechanical Engineering**  
+*Technical Focus: Thermodynamics, Fluid Mechanics, Heat Transfer, Materials Science*  
+*Foundation in engineering fundamentals that directly supports energy systems design, thermal analysis of renewable technologies, and mechanical components optimization for sustainable energy solutions*
 
 ## 📫 Let's Connect
 💼 Open to opportunities in renewable energy, energy consulting, and climate technology  
