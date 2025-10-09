@@ -80,7 +80,6 @@
 *Specialization: Engineering Physics and Chemistry, Finite Element Analysis (FEA), Industrial Engineering and Management, Automobile Engineering, Power Plant Engineering, Renewable Energy, Electrical Machines and Control, Mechatronics, Design of Machine Elements, Computer-Aided Design (CAD)*
   
   
-
 ## 📫 Let's Connect
 💼 Open to opportunities in renewable energy, energy consulting, and climate technology  
 🌱 Always eager to collaborate on sustainable energy projects  
