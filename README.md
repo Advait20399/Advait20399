@@ -1,8 +1,11 @@
 # 👋 Hi, I'm Advait
 ## About Me
 🎓 **Master's in Smart Energy Systems** graduate from Germany with expertise in sustainable energy technologies 
+
 🎓 **Bachelor's in Mechanical Engineering** graduate from India with  expertise in production, quality management, and logistics within core engineering technologies 
-⚡ Passionate about driving the energy transition through innovative renewable solutions  
+
+⚡ Passionate about driving the energy transition through innovative renewable solutions 
+
 🌍 Focused on developing climate-resilient energy systems for a sustainable future  
 
 ## 🛠️ Technical Skills
